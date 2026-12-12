@@ -19,11 +19,11 @@ h1{font-size:clamp(42px,7vw,78px);line-height:.98;margin:18px 0 20px;letter-spac
 .btn{display:inline-block;background:var(--gold);color:#18251e;text-decoration:none;padding:14px 23px;border-radius:4px;font-weight:800;font-size:14px;border:0;cursor:pointer}.btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.65);margin-left:8px}
 section{padding:75px 0}.sectionTag{color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:11px}h2{font-size:clamp(30px,4vw,46px);line-height:1.08;margin:10px 0 18px;color:var(--forest)}
 .intro{max-width:720px;font-size:18px;color:#536057}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.tile{background:white;border-radius:8px;overflow:hidden;box-shadow:0 8px 25px #17271b12}.tile .photo{height:190px;background:linear-gradient(135deg,#294734,#9a9d6b);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;letter-spacing:1px;text-transform:uppercase}.tile .pad{padding:22px}.tile h3{margin:0 0 8px;color:var(--forest);font-size:20px}.tile p{margin:0;color:#5e6961;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.tile{background:white;border-radius:8px;overflow:hidden;box-shadow:0 8px 25px #17271b12}.tile .photo{height:210px;background:#294734;overflow:hidden}.tile .photo img{width:100%;height:100%;object-fit:cover;display:block}.tile .pad{padding:22px}.tile h3{margin:0 0 8px;color:var(--forest);font-size:20px}.tile p{margin:0;color:#5e6961;font-size:14px}
 .dark{background:var(--forest);color:#fff}.dark h2{color:#fff}.dark .intro{color:#d6dfd7}.features{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}.feature{border:1px solid #ffffff25;padding:18px;border-radius:6px}.feature strong{display:block;color:var(--gold);margin-bottom:4px}
-.stay{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.photoBox{min-height:320px;border-radius:8px;background:linear-gradient(135deg,#304b38,#a6a27b);display:flex;align-items:center;justify-content:center;color:white;text-align:center;padding:20px;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.stay{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.photoBox{min-height:320px;border-radius:8px;overflow:hidden;background:#304b38}.photoBox img{width:100%;height:100%;min-height:320px;object-fit:cover;display:block}
 ul{padding-left:20px}li{margin:8px 0}.schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}.day{background:#fff;padding:22px;border-radius:7px;border-top:4px solid var(--gold)}.day small{color:var(--red);font-weight:800;letter-spacing:1px}.day h3{color:var(--forest);margin:8px 0}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.gallery div{height:190px;border-radius:7px;background:linear-gradient(135deg,#40583c,#b3a77c);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;text-align:center;padding:10px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.gallery div{height:210px;border-radius:7px;overflow:hidden;background:#40583c}.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.gallery div:hover img{transform:scale(1.04)}
 .booking{background:#fff;border-radius:10px;padding:30px;max-width:720px;margin:28px auto 0;box-shadow:0 12px 35px #14251d12}.booking label{display:block;font-size:13px;font-weight:700;margin:13px 0 5px}.booking input,.booking select,.booking textarea{width:100%;padding:12px;border:1px solid #d5dbd5;border-radius:4px;font:inherit;background:#fff}.booking .btn{width:100%;margin-top:18px}
 .note{font-size:12px;color:#69746c;margin-top:15px}.faq{max-width:800px;margin-top:25px}.faq details{padding:17px 0;border-bottom:1px solid #d9ded7}.faq summary{font-weight:700;cursor:pointer;color:var(--forest)}
 footer{background:#0c1812;color:#dce5dc;padding:35px 0;font-size:13px}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -46,9 +46,9 @@ footer{background:#0c1812;color:#dce5dc;padding:35px 0;font-size:13px}.footerrow
   <div class="sectionTag">A different kind of Christmas</div><h2>Trade the city lights for a sky full of stars.</h2>
   <p class="intro">Bring your favourite people and enjoy an easygoing Christmas getaway surrounded by trees, open spaces and the warmth of a campfire.</p>
   <div class="grid">
-    <article class="tile"><div class="photo">Add bonfire photograph</div><div class="pad"><h3>Bonfire evenings</h3><p>Unwind outdoors with a cosy campfire atmosphere and time to connect.</p></div></article>
-    <article class="tile"><div class="photo">Add camping photograph</div><div class="pad"><h3>Sleep under the stars</h3><p>Choose a tent stay or enquire about farmhouse accommodation.</p></div></article>
-    <article class="tile"><div class="photo">Add food / celebration photograph</div><div class="pad"><h3>Festive food & music</h3><p>Enjoy a planned festive menu, music and relaxed outdoor moments.</p></div></article>
+    <article class="tile"><div class="photo"><img src="images/Event%20site.jpeg" alt="Ghoti event and outdoor gathering area" loading="lazy"></div><div class="pad"><h3>Bonfire evenings</h3><p>Unwind outdoors with a cosy campfire atmosphere and time to connect.</p></div></article>
+    <article class="tile"><div class="photo"><img src="images/Camping%20Site.jpeg" alt="Camping area at Ghoti" loading="lazy"></div><div class="pad"><h3>Sleep under the stars</h3><p>Choose a tent stay or enquire about farmhouse accommodation.</p></div></article>
+    <article class="tile"><div class="photo"><img src="images/Open%20tarrace%20seating.jpeg" alt="Open terrace seating at the property" loading="lazy"></div><div class="pad"><h3>Festive food & music</h3><p>Enjoy a planned festive menu, music and relaxed outdoor moments.</p></div></article>
   </div>
 </div></section>
 <section class="dark"><div class="wrap">
@@ -83,7 +83,7 @@ footer{background:#0c1812;color:#dce5dc;padding:35px 0;font-size:13px}.footerrow
     <p><strong>Additional charges:</strong> Bisleri or equivalent drinking-water bottles will be charged at actual cost. A <strong>₹500 corkage / service charge per guest-owned bottle</strong> is proposed; guests bring their own bottle and the organiser does not supply alcohol. This charge and any consumption are strictly subject to all applicable Maharashtra excise permissions/licences and written confirmation from the relevant authority. If the required permissions are not in place, guests may not bring or consume alcohol at the event and no corkage/service charge will be collected.</p>
     <p class="note">Group tent bookings must be coordinated directly with the organiser. Prices are per package, not per person unless stated. Family package covers 2 adults + 2 children. Children of any age are welcome; all children must remain under adult supervision. Taxes, availability, site readiness, safety checks and final booking terms must be stated in the written confirmation before payment.</p>
   </div>
-  <div class="photoBox">Actual Ghoti property photograph to be enhanced and styled for the final page</div>
+  <div class="photoBox"><img src="images/Farmhouse%20image.jpeg" alt="Farmhouse at Ghoti" loading="lazy"></div>
 </div></section>
 <section id="schedule" style="background:#eee9dd"><div class="wrap">
   <div class="sectionTag">A festive weekend</div><h2>What your getaway could look like.</h2>
@@ -96,7 +96,14 @@ footer{background:#0c1812;color:#dce5dc;padding:35px 0;font-size:13px}.footerrow
 </div></section>
 <section><div class="wrap"><div class="sectionTag">A glimpse of Ghoti</div><h2>Bring the outdoors closer.</h2>
   <p class="intro">The final gallery will use enhanced versions of your actual Ghoti property and camping photographs. We’ll improve lighting, colour, framing and presentation, and add tasteful event styling while keeping the property truthful to what guests will experience.</p>
-  <div class="gallery"><div>Property & trees</div><div>Camping setup</div><div>Farmhouse stay</div><div>Bonfire area</div><div>Food & festive table</div><div>Morning nature views</div></div>
+  <div class="gallery">
+    <div><img src="images/Open%20tarrace.jpeg" alt="Open terrace at Ghoti" loading="lazy"></div>
+    <div><img src="images/Camping%20Site.jpeg" alt="Camping setup" loading="lazy"></div>
+    <div><img src="images/Open%20tarrace%20bedroom.jpeg" alt="Open terrace bedroom" loading="lazy"></div>
+    <div><img src="images/Event%20site.jpeg" alt="Outdoor event space" loading="lazy"></div>
+    <div><img src="images/Open%20tarrace%20seating.jpeg" alt="Terrace seating" loading="lazy"></div>
+    <div><img src="images/Farmhouse%20image.jpeg" alt="Farmhouse stay" loading="lazy"></div>
+  </div>
 </div></section>
 <section id="booking" class="dark"><div class="wrap" style="text-align:center">
   <div class="sectionTag">Limited event capacity</div><h2>Make this Christmas a little more memorable.</h2>
